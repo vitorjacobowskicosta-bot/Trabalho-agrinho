@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz: Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <header>
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+            <p id="question-number">Pergunta 1 de 10</p>
+        </header>
+
+        <main id="quiz-body">
+            <h2 id="question-text">Texto da pergunta aqui?</h2>
+            <div id="options-container" class="options-container">
+                <!-- As alternativas serão geradas pelo JavaScript -->
+            </div>
+            <button id="next-btn" class="btn hidden">Próxima Pergunta</button>
+        </main>
+
+        <section id="result-screen" class="hidden">
+            <h2>Quiz Concluído!</h2>
+            <p id="score-text">Você acertou 0 de 10 perguntas.</p>
+            <p id="feedback-text"></p>
+            <button id="restart-btn" class="btn">Refazer Quiz</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
